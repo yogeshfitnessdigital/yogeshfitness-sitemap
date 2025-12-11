@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core Pages -->
+  <url>
+    <loc>https://yogeshfitness.in/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://yogeshfitness.in/fitnessanswershub</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Topic Pages -->
+  <url><loc>https://yogeshfitness.in/fatlossworkoutathome</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/weightlosscoachindia</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/bestonlinefitnesstrainerindia</loc><changefreq>monthly</changefreq></url>
+
+  <!-- New 4 Pages -->
+  <url><loc>https://yogeshfitness.in/onlinepersonaltrainerindia</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/personalfitnesstrainerathome</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/celebrityfitnesstrainerindia</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/21daysweightlossprogram</loc><changefreq>monthly</changefreq></url>
+
+  <!-- New Batch -->
+  <url><loc>https://yogeshfitness.in/mumbaipersonaltrainer</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/fitnesstrainernearme</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/weightlossindianmealplan</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://yogeshfitness.in/21daysfitchallenge</loc><changefreq>monthly</changefreq></url>
+
+</urlset>
